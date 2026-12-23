@@ -1,0 +1,45 @@
+========================================================================
+FOUNDER FINANCE LAB — founder dashboard
+ILLUSTRATIVE example company; invented inputs, not financial advice.
+========================================================================
+
+1) RUNWAY & BURN
+   Cash $850,000 | revenue $42,000/mo (+8%/mo base) | expenses $118,000/mo (+2%/mo base)
+   bear: net burn now $76,000/mo | runway 10.0 months | cash-zero 2027-10-23
+   base: net burn now $76,000/mo | runway 13.5 months | cash-zero 2028-02-09
+   bull: net burn now $76,000/mo | runway beyond horizon | cash-zero —
+   Cash needed for 18 months (base): $953,743 -> raise at least $103,743 more
+
+2) UNIT ECONOMICS (illustrative SaaS inputs)
+   CAC $300 | ARPA $49/mo | gross margin 78% | churn 4.5%/mo
+   LTV (churn-adjusted) $849 | LTV:CAC 2.83x | payback 7.8 months | expected lifetime 22.2 months
+   Verdict: MARGINAL: LTV:CAC below the 3x rule of thumb
+
+3) FUNDRAISING & DILUTION (option pool created in the pre-money)
+   seed: raise $1,500,000 at $6,000,000 pre / $7,500,000 post, pool target 10%
+      price/share $0.5250 | new investor shares 2,857,143 | new pool shares 1,428,571
+      ownership: founders 70.0%, option_pool 10.0%, seed 20.0%
+   series_a: raise $6,000,000 at $24,000,000 pre / $30,000,000 post, pool target 12%
+      price/share $1.5867 | new investor shares 3,781,513 | new pool shares 840,336
+      ownership: founders 52.9%, option_pool 12.0%, seed 15.1%, series_a 20.0%
+   Exit at $15,000,000 (1x non-participating):
+      seed: $2,000,000 (13.3% of exit) [converted]
+      series_a: $6,000,000 (40.0% of exit) [took preference]
+      common (founders & team): $7,000,000 (46.7% of exit)
+   Exit at $60,000,000 (1x non-participating):
+      seed: $10,303,030 (17.2% of exit) [converted]
+      series_a: $13,636,364 (22.7% of exit) [converted]
+      common (founders & team): $36,060,606 (60.1% of exit)
+
+4) PRICING BREAK-EVEN
+   Price $49/mo | variable cost $11/customer-mo | contribution $38 (78%)
+   Fixed costs $95,000/mo -> break-even 2,486 customers ($121,814/mo revenue)
+   Current ~857 customers (revenue/ARPA) | margin of safety -190.0%
+   Sensitivity — break-even customers by price (variable cost held):
+      price $39: 3,367 customers
+      price $49: 2,486 customers
+      price $59: 1,971 customers
+      price $79: 1,393 customers
+
+CSV export written: results/founder_dashboard.csv (28 metrics)
+Reminder: illustrative inputs, planning arithmetic — not financial advice.

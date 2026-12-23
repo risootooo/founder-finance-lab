@@ -1,0 +1,29 @@
+section,metric,value,note
+runway,bear_runway_months,10.02,cash-zero 2027-10-23
+runway,bear_net_burn_now,76000,
+runway,base_runway_months,13.53,cash-zero 2028-02-09
+runway,base_net_burn_now,76000,
+runway,bull_runway_months,inf,cash-zero —
+runway,bull_net_burn_now,76000,
+runway,cash_needed_18mo_base,953743,
+unit_economics,cac,300.00,
+unit_economics,ltv,849.33,"churn-adjusted, undiscounted"
+unit_economics,ltv_to_cac,2.831,
+unit_economics,payback_months,7.85,
+unit_economics,verdict,MARGINAL: LTV:CAC below the 3x rule of thumb,
+dilution,founders_pct_after_seed,70.00,"percent, fully diluted"
+dilution,seed_price_per_share,0.5250,
+dilution,founders_pct_after_series_a,52.89,"percent, fully diluted"
+dilution,series_a_price_per_share,1.5867,
+waterfall,exit_15000000_seed,2000000,converted
+waterfall,exit_15000000_series_a,6000000,took preference
+waterfall,exit_15000000_common (founders & team),7000000,
+waterfall,exit_60000000_seed,10303030,converted
+waterfall,exit_60000000_series_a,13636364,converted
+waterfall,exit_60000000_common (founders & team),36060606,
+break_even,break_even_customers,2486,
+break_even,break_even_revenue_monthly,121814,
+break_even,be_customers_at_price_39,3367,
+break_even,be_customers_at_price_49,2486,
+break_even,be_customers_at_price_59,1971,
+break_even,be_customers_at_price_79,1393,
